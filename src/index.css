@@ -11,3 +11,26 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.nav-link {
+  margin-left: 27px;
+  font-size: 18px;
+  color: #989595;
+}
+.text a{
+   text-decoration: none;
+   color: #656262;
+   
+}
+.hover-underline:hover{
+  text-decoration: underline;
+}
+.Linked a{
+  text-decoration: none;
+  margin: 5px;
+  list-style: none;
+}
+.Links li a{
+  line-height: 2.2rem;
+  margin: 5px;
+}
